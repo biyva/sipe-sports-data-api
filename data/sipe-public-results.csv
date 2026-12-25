@@ -1,0 +1,357 @@
+date,league,section,tier,variance,matchup,pick,odds,closing_odds,clv_pct,result
+2026-11-11,NCAAB,high_variance,High-Variance,high,CALIFORNIA GOLDEN BE,CALIFORNIA GOLDEN BE,315,270,12.16,loss
+2026-11-11,NCAAF,singles,Singles,low,Georgia Bulldogs ML,Georgia Bulldogs ML,-720,-850,1.9,win
+2026-11-11,NCAAF,singles,Singles,low,Notre Dame Fighting Irish ML,Notre Dame Fighting Irish ML,-4500,-5000,0.22,win
+2026-11-11,NCAAF,singles,Singles,low,Liberty Flames ML,Liberty Flames ML,-1400,-2100,2.27,win
+2026-11-11,NCAAF,singles,Singles,low,Central Michigan Chippewas ML,Central Michigan Chippewas ML,-950,-1050,0.92,win
+2026-11-11,NBA,singles,Singles,low,San Antonio Spurs ML,San Antonio Spurs ML,-1100,-1180,0.57,win
+2026-11-11,NBA,singles,Singles,low,Los Angeles Lakers ML,Los Angeles Lakers ML,-800,-930,1.58,win
+2026-11-11,NCAAF,singles,Singles,low,Alabama Crimson Tide ML,Alabama Crimson Tide ML,-850,-800,-0.65,win
+2026-11-11,NCAAF,band_ladder,Band 1x-2x,low,Notre Dame Fighting Irish ML,Notre Dame Fighting Irish ML,-4500,-5000,0.22,win
+2026-11-16,NBA,safe,Safe,low,PHILADELPHIA 76ERS,PHILADELPHIA 76ERS,-209,-230,3.04,win
+2026-11-16,Tennis,high_variance,High-Variance,high,FLAVIO COBOLLI,FLAVIO COBOLLI,316,,,loss
+2026-11-16,NBA,safe,Safe,low,MEMPHIS GRIZZLIES,MEMPHIS GRIZZLIES,-150,-170,4.94,win
+2026-11-16,NHL,high_variance,High-Variance,high,VANCOUVER CANUCKS,VANCOUVER CANUCKS,300,270,8.11,win
+2026-11-16,NCAAF,singles,Singles,low,Western Michigan Broncos ML,Western Michigan Broncos ML,-650,-950,4.4,win
+2026-11-16,NBA,singles,Singles,low,Cleveland Cavaliers ML,Cleveland Cavaliers ML,-345,-327,-1.22,win
+2026-11-16,NCAAF,singles,Singles,low,Ohio Bobcats ML,Ohio Bobcats ML,-450,-410,-1.74,win
+2026-11-16,NCAAF,singles,Singles,low,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,Tennis,singles,Singles,low,Daniil Medvedev ML,Daniil Medvedev ML,-365,,,win
+2026-11-16,NBA,singles,Singles,low,Boston Celtics ML,Boston Celtics ML,-340,-358,1.16,loss
+2026-11-16,NBA,singles,Singles,low,Denver Nuggets ML,Denver Nuggets ML,-400,-426,1.24,loss
+2026-11-16,NHL,singles,Singles,low,Utah Mammoth ML,Utah Mammoth ML,-325,-340,1.05,loss
+2026-11-16,NFL,band_ladder,Band 13x-21x,high,Baltimore Ravens ML,Baltimore Ravens ML,-220,-218,-0.29,loss
+2026-11-16,NBA,band_ladder,Band 13x-21x,high,Golden State Warriors ML,Golden State Warriors ML,-149,-170,5.22,loss
+2026-11-16,NCAAF,band_ladder,Band 13x-21x,high,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,NBA,band_ladder,Band 13x-21x,high,Memphis Grizzlies ML,Memphis Grizzlies ML,-150,-170,4.94,win
+2026-11-16,NBA,band_ladder,Band 13x-21x,high,Philadelphia 76ers ML,Philadelphia 76ers ML,-209,-230,3.04,win
+2026-11-16,NCAAF,band_ladder,Band 1x-2x,low,Western Michigan Broncos ML,Western Michigan Broncos ML,-650,-950,4.4,win
+2026-11-16,NBA,band_ladder,Band 21x-34x,high,Houston Rockets ML,Houston Rockets ML,-140,-120,-6.49,loss
+2026-11-16,NBA,band_ladder,Band 21x-34x,high,Golden State Warriors ML,Golden State Warriors ML,-149,-170,5.22,loss
+2026-11-16,NCAAF,band_ladder,Band 21x-34x,high,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,Tennis,band_ladder,Band 21x-34x,high,Daniil Medvedev ML,Daniil Medvedev ML,-365,,,win
+2026-11-16,NBA,band_ladder,Band 21x-34x,high,Boston Celtics ML,Boston Celtics ML,-340,-358,1.16,loss
+2026-11-16,NBA,band_ladder,Band 21x-34x,high,Memphis Grizzlies ML,Memphis Grizzlies ML,-150,-170,4.94,win
+2026-11-16,Tennis,band_ladder,Band 21x-34x,high,Alexander Zverev ML,Alexander Zverev ML,-188,,,win
+2026-11-16,NHL,band_ladder,Band 21x-34x,high,Utah Mammoth ML,Utah Mammoth ML,-325,-340,1.05,loss
+2026-11-16,NCAAF,band_ladder,Band 2x-3x,low,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,Tennis,band_ladder,Band 2x-3x,low,Alexander Zverev ML,Alexander Zverev ML,-188,,,win
+2026-11-16,NBA,band_ladder,Band 34x-55x,high,Houston Rockets ML,Houston Rockets ML,-140,-120,-6.49,loss
+2026-11-16,NFL,band_ladder,Band 34x-55x,high,Baltimore Ravens ML,Baltimore Ravens ML,-220,-218,-0.29,loss
+2026-11-16,NBA,band_ladder,Band 34x-55x,high,Golden State Warriors ML,Golden State Warriors ML,-149,-170,5.22,loss
+2026-11-16,NCAAF,band_ladder,Band 34x-55x,high,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,NBA,band_ladder,Band 34x-55x,high,Memphis Grizzlies ML,Memphis Grizzlies ML,-150,-170,4.94,win
+2026-11-16,NBA,band_ladder,Band 34x-55x,high,Philadelphia 76ers ML,Philadelphia 76ers ML,-209,-230,3.04,win
+2026-11-16,Tennis,band_ladder,Band 34x-55x,high,Alexander Zverev ML,Alexander Zverev ML,-188,,,win
+2026-11-16,NCAAF,band_ladder,Band 3x-5x,mid,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,NBA,band_ladder,Band 3x-5x,mid,Philadelphia 76ers ML,Philadelphia 76ers ML,-209,-230,3.04,win
+2026-11-16,Tennis,band_ladder,Band 3x-5x,mid,Alexander Zverev ML,Alexander Zverev ML,-188,,,win
+2026-11-16,NCAAF,band_ladder,Band 5x-8x,mid,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,NBA,band_ladder,Band 5x-8x,mid,Memphis Grizzlies ML,Memphis Grizzlies ML,-150,-170,4.94,win
+2026-11-16,NBA,band_ladder,Band 5x-8x,mid,Philadelphia 76ers ML,Philadelphia 76ers ML,-209,-230,3.04,win
+2026-11-16,Tennis,band_ladder,Band 5x-8x,mid,Alexander Zverev ML,Alexander Zverev ML,-188,,,win
+2026-11-16,NBA,band_ladder,Band 8x-13x,mid,Houston Rockets ML,Houston Rockets ML,-140,-120,-6.49,loss
+2026-11-16,NBA,band_ladder,Band 8x-13x,mid,Golden State Warriors ML,Golden State Warriors ML,-149,-170,5.22,loss
+2026-11-16,NCAAF,band_ladder,Band 8x-13x,mid,Miami (OH) RedHawks ML,Miami (OH) RedHawks ML,-300,-375,5.26,win
+2026-11-16,Tennis,band_ladder,Band 8x-13x,mid,Daniil Medvedev ML,Daniil Medvedev ML,-365,,,win
+2026-11-16,NBA,band_ladder,Band 8x-13x,mid,Memphis Grizzlies ML,Memphis Grizzlies ML,-150,-170,4.94,win
+2026-11-22,NFL,safe,Safe,low,DALLAS COWBOYS,DALLAS COWBOYS,-336,-373,2.33,win
+2026-11-22,NFL,core,Core,mid,Minnesota Vikings @ San Francisco 49ers,UNDER 46.0,-110,-115,2.11,win
+2026-11-22,NFL,safe,Safe,low,LOS ANGELES CHARGERS,LOS ANGELES CHARGERS,-165,-167,0.45,loss
+2026-11-22,NBA,singles,Singles,low,New York Knicks ML,New York Knicks ML,-340,-237,-8.99,win
+2026-11-22,NBA,singles,Singles,low,Denver Nuggets ML,Denver Nuggets ML,-400,-419,0.92,win
+2026-11-22,NFL,singles,Singles,low,Denver Broncos ML,Denver Broncos ML,-550,-660,2.63,win
+2026-11-22,NFL,singles,Singles,low,Chicago Bears ML,Chicago Bears ML,-650,-700,0.96,win
+2026-11-22,NFL,singles,Singles,low,Kansas City Chiefs ML,Kansas City Chiefs ML,-1100,-1400,1.82,win
+2026-11-22,NFL,singles,Singles,low,Buffalo Bills ML,Buffalo Bills ML,-1600,-1660,0.21,win
+2026-11-22,NFL,singles,Singles,low,Dallas Cowboys ML,Dallas Cowboys ML,-336,-373,2.33,win
+2026-11-22,NBA,singles,Singles,low,Boston Celtics ML,Boston Celtics ML,-335,-336,0.07,loss
+2026-11-22,NBA,band_ladder,Band 13x-21x,high,Orlando Magic ML,Orlando Magic ML,-198,-196,-0.34,loss
+2026-11-22,NFL,band_ladder,Band 13x-21x,high,Carolina Panthers ML,Carolina Panthers ML,-137,-135,-0.62,win
+2026-11-22,NCAAF,band_ladder,Band 13x-21x,high,Eastern Michigan Eagles ML,Eastern Michigan Eagles ML,-200,-258,8.1,win
+2026-11-22,NFL,band_ladder,Band 13x-21x,high,Los Angeles Chargers ML,Los Angeles Chargers ML,-165,-167,0.45,loss
+2026-11-22,NFL,band_ladder,Band 13x-21x,high,Dallas Cowboys ML,Dallas Cowboys ML,-336,-373,2.33,win
+2026-11-22,NBA,band_ladder,Band 13x-21x,high,Miami Heat ML,Miami Heat ML,-165,-184,4.05,win
+2026-11-22,NFL,band_ladder,Band 1x-2x,low,Buffalo Bills ML,Buffalo Bills ML,-1600,-1660,0.21,win
+2026-11-22,NFL,band_ladder,Band 21x-34x,high,Detroit Lions ML,Detroit Lions ML,-205,-219,2.14,win
+2026-11-22,NFL,band_ladder,Band 21x-34x,high,Carolina Panthers ML,Carolina Panthers ML,-137,-135,-0.62,win
+2026-11-22,NCAAF,band_ladder,Band 21x-34x,high,Eastern Michigan Eagles ML,Eastern Michigan Eagles ML,-200,-258,8.1,win
+2026-11-22,NFL,band_ladder,Band 21x-34x,high,Los Angeles Chargers ML,Los Angeles Chargers ML,-165,-167,0.45,loss
+2026-11-22,NFL,band_ladder,Band 21x-34x,high,Dallas Cowboys ML,Dallas Cowboys ML,-336,-373,2.33,win
+2026-11-22,NBA,band_ladder,Band 21x-34x,high,Miami Heat ML,Miami Heat ML,-165,-184,4.05,win
+2026-11-22,NHL,band_ladder,Band 21x-34x,high,Carolina Hurricanes ML,Carolina Hurricanes ML,-158,-162,0.97,win
+2026-11-22,NBA,band_ladder,Band 2x-3x,low,Denver Nuggets ML,Denver Nuggets ML,-400,-419,0.92,win
+2026-11-22,NFL,band_ladder,Band 2x-3x,low,Los Angeles Chargers ML,Los Angeles Chargers ML,-165,-167,0.45,loss
+2026-11-22,NFL,band_ladder,Band 34x-55x,high,Detroit Lions ML,Detroit Lions ML,-205,-219,2.14,win
+2026-11-22,NFL,band_ladder,Band 34x-55x,high,Carolina Panthers ML,Carolina Panthers ML,-137,-135,-0.62,win
+2026-11-22,NCAAF,band_ladder,Band 34x-55x,high,Eastern Michigan Eagles ML,Eastern Michigan Eagles ML,-200,-258,8.1,win
+2026-11-22,NFL,band_ladder,Band 34x-55x,high,Los Angeles Chargers ML,Los Angeles Chargers ML,-165,-167,0.45,loss
+2026-11-22,NFL,band_ladder,Band 34x-55x,high,San Francisco 49ers ML,San Francisco 49ers ML,-174,-198,4.63,win
+2026-11-22,Tennis,band_ladder,Band 34x-55x,high,Carlos Alcaraz ML,Carlos Alcaraz ML,-202,,,win
+2026-11-22,NBA,band_ladder,Band 34x-55x,high,Miami Heat ML,Miami Heat ML,-165,-184,4.05,win
+2026-11-22,NHL,band_ladder,Band 34x-55x,high,Dallas Stars ML,Dallas Stars ML,-222,-230,1.09,win
+2026-11-22,NBA,band_ladder,Band 3x-5x,mid,Denver Nuggets ML,Denver Nuggets ML,-400,-419,0.92,win
+2026-11-22,NCAAF,band_ladder,Band 3x-5x,mid,Eastern Michigan Eagles ML,Eastern Michigan Eagles ML,-200,-258,8.1,win
+2026-11-22,NFL,band_ladder,Band 3x-5x,mid,Los Angeles Chargers ML,Los Angeles Chargers ML,-165,-167,0.45,loss
+2026-11-22,NFL,band_ladder,Band 5x-8x,mid,Detroit Lions ML,Detroit Lions ML,-205,-219,2.14,win
+2026-11-22,NFL,band_ladder,Band 5x-8x,mid,Carolina Panthers ML,Carolina Panthers ML,-137,-135,-0.62,win
+2026-11-22,NCAAF,band_ladder,Band 5x-8x,mid,Eastern Michigan Eagles ML,Eastern Michigan Eagles ML,-200,-258,8.1,win
+2026-11-22,NFL,band_ladder,Band 5x-8x,mid,Dallas Cowboys ML,Dallas Cowboys ML,-336,-373,2.33,win
+2026-11-22,NFL,band_ladder,Band 8x-13x,mid,Detroit Lions ML,Detroit Lions ML,-205,-219,2.14,win
+2026-11-22,NFL,band_ladder,Band 8x-13x,mid,Carolina Panthers ML,Carolina Panthers ML,-137,-135,-0.62,win
+2026-11-22,NCAAF,band_ladder,Band 8x-13x,mid,Eastern Michigan Eagles ML,Eastern Michigan Eagles ML,-200,-258,8.1,win
+2026-11-22,NFL,band_ladder,Band 8x-13x,mid,Los Angeles Chargers ML,Los Angeles Chargers ML,-165,-167,0.45,loss
+2026-11-22,NFL,band_ladder,Band 8x-13x,mid,Dallas Cowboys ML,Dallas Cowboys ML,-336,-373,2.33,win
+2026-11-25,NHL,core,Core,mid,SAN JOSE SHARKS,SAN JOSE SHARKS,128,114,6.54,loss
+2026-11-25,NBA,high_variance,High-Variance,high,CLEVELAND CAVALIERS,CLEVELAND CAVALIERS,135,151,-6.37,loss
+2026-11-27,NCAAB,high_variance,High-Variance,high,IOWA STATE CYCLONES,IOWA STATE CYCLONES,130,-102,16.14,loss
+2026-11-27,NCAAF,core,Core,mid,JACKSONVILLE STATE G,JACKSONVILLE STATE G,128,124,1.79,win
+2026-11-27,NBA,safe,Safe,low,MINNESOTA TIMBERWOLV,MINNESOTA TIMBERWOLV,-157,-148,-2.31,loss
+2026-11-27,NCAAF,high_variance,High-Variance,high,NORTH DAKOTA STATE B,NORTH DAKOTA STATE B,230,,,win
+2026-11-27,EPL,core,Core,mid,Chelsea @ Nottingham Forest,UNDER 2.5,110,105,2.44,loss
+2026-11-27,NHL,core,Core,mid,PITTSBURGH PENGUINS,PITTSBURGH PENGUINS,125,110,7.14,win
+2026-11-27,NBA,high_variance,High-Variance,high,DALLAS MAVERICKS,DALLAS MAVERICKS,130,146,-6.5,win
+2026-11-27,EPL,core,Core,mid,Brentford @ Manchester United,OVER 3.5,130,135,-2.13,win
+2026-11-27,NBA,safe,Safe,low,PHILADELPHIA 76ERS,PHILADELPHIA 76ERS,-156,-184,6.32,win
+2026-11-27,NBA,high_variance,High-Variance,high,DALLAS MAVERICKS,DALLAS MAVERICKS,133,146,-5.28,win
+2026-11-27,NCAAF,safe,Safe,low,SOUTH CAROLINA GAMEC,SOUTH CAROLINA GAMEC,-220,-270,6.14,loss
+2026-11-27,NBA,high_variance,High-Variance,high,MILWAUKEE BUCKS,MILWAUKEE BUCKS,375,331,10.21,loss
+2026-11-27,NCAAF,band_ladder,Band 1x-2x,low,Georgia Bulldogs ML,Georgia Bulldogs ML,-8000,-8000,0,win
+2026-11-28,NCAAF,safe,Safe,low,SOUTH CAROLINA GAMEC,SOUTH CAROLINA GAMEC,-220,-270,6.14,loss
+2026-11-28,NCAAF,band_ladder,Band 13x-21x,high,Kennesaw State Owls ML,Kennesaw State Owls ML,-160,-170,2.31,win
+2026-11-28,NCAAF,band_ladder,Band 13x-21x,high,Northwestern Wildcats ML,Northwestern Wildcats ML,-155,-198,9.31,win
+2026-11-28,NCAAF,band_ladder,Band 13x-21x,high,South Carolina Gamecocks ML,South Carolina Gamecocks ML,-220,-270,6.14,loss
+2026-11-28,NCAAF,band_ladder,Band 13x-21x,high,Marshall Thundering Herd ML,Marshall Thundering Herd ML,-220,-278,6.97,win
+2026-11-28,NFL,band_ladder,Band 13x-21x,high,New England Patriots ML,New England Patriots ML,-148,-183,8.36,win
+2026-11-28,NCAAF,band_ladder,Band 13x-21x,high,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,UConn Huskies ML,UConn Huskies ML,-155,-170,3.58,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,Northwestern Wildcats ML,Northwestern Wildcats ML,-155,-198,9.31,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,Washington State Cougars ML,Washington State Cougars ML,-145,-170,6.39,win
+2026-11-28,NHL,band_ladder,Band 21x-34x,high,New York Rangers ML,New York Rangers ML,-173,-162,-2.43,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,South Carolina Gamecocks ML,South Carolina Gamecocks ML,-220,-270,6.14,loss
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,Marshall Thundering Herd ML,Marshall Thundering Herd ML,-220,-278,6.97,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAF,band_ladder,Band 2x-3x,low,South Carolina Gamecocks ML,South Carolina Gamecocks ML,-220,-270,6.14,loss
+2026-11-28,NCAAF,band_ladder,Band 2x-3x,low,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,Kennesaw State Owls ML,Kennesaw State Owls ML,-160,-170,2.31,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,South Florida Bulls ML,South Florida Bulls ML,-250,-270,2.16,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,UConn Huskies ML,UConn Huskies ML,-155,-170,3.58,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,Northwestern Wildcats ML,Northwestern Wildcats ML,-155,-198,9.31,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,South Carolina Gamecocks ML,South Carolina Gamecocks ML,-220,-270,6.14,loss
+2026-11-28,NFL,band_ladder,Band 34x-55x,high,New England Patriots ML,New England Patriots ML,-148,-183,8.36,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAF,band_ladder,Band 3x-5x,mid,South Carolina Gamecocks ML,South Carolina Gamecocks ML,-220,-270,6.14,loss
+2026-11-28,NCAAF,band_ladder,Band 3x-5x,mid,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAF,band_ladder,Band 5x-8x,mid,South Florida Bulls ML,South Florida Bulls ML,-250,-270,2.16,win
+2026-11-28,NCAAF,band_ladder,Band 5x-8x,mid,Washington State Cougars ML,Washington State Cougars ML,-145,-170,6.39,win
+2026-11-28,NCAAF,band_ladder,Band 5x-8x,mid,South Carolina Gamecocks ML,South Carolina Gamecocks ML,-220,-270,6.14,loss
+2026-11-28,NCAAF,band_ladder,Band 5x-8x,mid,Marshall Thundering Herd ML,Marshall Thundering Herd ML,-220,-278,6.97,win
+2026-11-28,NCAAF,band_ladder,Band 8x-13x,mid,Northwestern Wildcats ML,Northwestern Wildcats ML,-155,-198,9.31,win
+2026-11-28,NCAAF,band_ladder,Band 8x-13x,mid,South Carolina Gamecocks ML,South Carolina Gamecocks ML,-220,-270,6.14,loss
+2026-11-28,NCAAF,band_ladder,Band 8x-13x,mid,Marshall Thundering Herd ML,Marshall Thundering Herd ML,-220,-278,6.97,win
+2026-11-28,NFL,band_ladder,Band 8x-13x,mid,New England Patriots ML,New England Patriots ML,-148,-183,8.36,win
+2026-11-28,NCAAF,band_ladder,Band 8x-13x,mid,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAB,safe,Safe,low,LOUISVILLE CARDINALS,LOUISVILLE CARDINALS,-176,-225,8.57,win
+2026-11-28,NBA,band_ladder,Band 13x-21x,high,Chicago Bulls ML,Chicago Bulls ML,-140,119,-21.72,win
+2026-11-28,NFL,band_ladder,Band 13x-21x,high,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-159,-189,6.53,loss
+2026-11-28,NCAAF,band_ladder,Band 13x-21x,high,Houston Cougars ML,Houston Cougars ML,-155,-166,2.67,win
+2026-11-28,NCAAF,band_ladder,Band 13x-21x,high,Washington State Cougars ML,Washington State Cougars ML,-145,-170,6.39,win
+2026-11-28,NFL,band_ladder,Band 13x-21x,high,New England Patriots ML,New England Patriots ML,-148,-183,8.36,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,Kennesaw State Owls ML,Kennesaw State Owls ML,-160,-170,2.31,win
+2026-11-28,NBA,band_ladder,Band 21x-34x,high,Chicago Bulls ML,Chicago Bulls ML,-140,119,-21.72,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,Houston Cougars ML,Houston Cougars ML,-155,-166,2.67,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,Central Michigan Chippewas ML,Central Michigan Chippewas ML,-172,-166,-1.31,win
+2026-11-28,NFL,band_ladder,Band 21x-34x,high,New England Patriots ML,New England Patriots ML,-148,-183,8.36,win
+2026-11-28,NCAAF,band_ladder,Band 21x-34x,high,Virginia Tech Hokies ML,Virginia Tech Hokies ML,-137,-125,-3.89,loss
+2026-11-28,NCAAF,band_ladder,Band 2x-3x,low,Marshall Thundering Herd ML,Marshall Thundering Herd ML,-220,-278,6.97,win
+2026-11-28,NCAAF,band_ladder,Band 2x-3x,low,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,Kennesaw State Owls ML,Kennesaw State Owls ML,-160,-170,2.31,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,Houston Cougars ML,Houston Cougars ML,-155,-166,2.67,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,UConn Huskies ML,UConn Huskies ML,-155,-170,3.58,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,Washington State Cougars ML,Washington State Cougars ML,-145,-170,6.39,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,Central Michigan Chippewas ML,Central Michigan Chippewas ML,-172,-166,-1.31,win
+2026-11-28,NFL,band_ladder,Band 34x-55x,high,New England Patriots ML,New England Patriots ML,-148,-183,8.36,win
+2026-11-28,NCAAF,band_ladder,Band 34x-55x,high,Virginia Tech Hokies ML,Virginia Tech Hokies ML,-137,-125,-3.89,loss
+2026-11-28,NCAAF,band_ladder,Band 3x-5x,mid,Marshall Thundering Herd ML,Marshall Thundering Herd ML,-220,-278,6.97,win
+2026-11-28,NCAAF,band_ladder,Band 3x-5x,mid,SMU Mustangs ML,SMU Mustangs ML,-265,-285,1.96,loss
+2026-11-28,NCAAF,band_ladder,Band 5x-8x,mid,Michigan State Spartans ML,Michigan State Spartans ML,-132,-130,-0.66,win
+2026-11-28,NCAAF,band_ladder,Band 5x-8x,mid,Houston Cougars ML,Houston Cougars ML,-155,-166,2.67,win
+2026-11-28,NCAAF,band_ladder,Band 5x-8x,mid,Virginia Tech Hokies ML,Virginia Tech Hokies ML,-137,-125,-3.89,loss
+2026-11-28,NBA,band_ladder,Band 8x-13x,mid,Chicago Bulls ML,Chicago Bulls ML,-140,119,-21.72,win
+2026-11-28,NCAAF,band_ladder,Band 8x-13x,mid,Houston Cougars ML,Houston Cougars ML,-155,-166,2.67,win
+2026-11-28,NCAAF,band_ladder,Band 8x-13x,mid,UConn Huskies ML,UConn Huskies ML,-155,-170,3.58,win
+2026-11-28,NCAAF,band_ladder,Band 8x-13x,mid,Virginia Tech Hokies ML,Virginia Tech Hokies ML,-137,-125,-3.89,loss
+2026-11-29,NBA,safe,Safe,low,NEW YORK KNICKS,NEW YORK KNICKS,-200,-204,0.66,loss
+2026-11-29,NHL,core,Core,mid,Minnesota Wild @ Chicago Blackhawks,OVER 6.5,120,-125,22.22,loss
+2026-11-29,NBA,safe,Safe,low,PHOENIX SUNS,PHOENIX SUNS,-189,-191,0.36,loss
+2026-11-29,NBA,band_ladder,Band 13x-21x,high,Los Angeles Lakers ML,Los Angeles Lakers ML,-183,-203,3.61,win
+2026-11-29,NFL,band_ladder,Band 13x-21x,high,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-160,-189,6.27,loss
+2026-11-29,NBA,band_ladder,Band 13x-21x,high,Phoenix Suns ML,Phoenix Suns ML,-189,-191,0.36,loss
+2026-11-29,NBA,band_ladder,Band 13x-21x,high,New York Knicks ML,New York Knicks ML,-200,-204,0.66,loss
+2026-11-29,NFL,band_ladder,Band 13x-21x,high,New England Patriots ML,New England Patriots ML,-174,-183,1.83,win
+2026-11-29,NFL,band_ladder,Band 13x-21x,high,Cleveland Browns ML,Cleveland Browns ML,-230,-259,3.51,loss
+2026-11-29,NFL,band_ladder,Band 1x-2x,low,Jacksonville Jaguars ML,Jacksonville Jaguars ML,-900,-980,0.82,win
+2026-11-29,NBA,band_ladder,Band 21x-34x,high,Los Angeles Lakers ML,Los Angeles Lakers ML,-183,-203,3.61,win
+2026-11-29,NFL,band_ladder,Band 21x-34x,high,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-160,-189,6.27,loss
+2026-11-29,NBA,band_ladder,Band 21x-34x,high,Phoenix Suns ML,Phoenix Suns ML,-189,-191,0.36,loss
+2026-11-29,NBA,band_ladder,Band 21x-34x,high,New York Knicks ML,New York Knicks ML,-200,-204,0.66,loss
+2026-11-29,NFL,band_ladder,Band 21x-34x,high,New England Patriots ML,New England Patriots ML,-174,-183,1.83,win
+2026-11-29,NFL,band_ladder,Band 21x-34x,high,Cleveland Browns ML,Cleveland Browns ML,-230,-259,3.51,loss
+2026-11-29,NBA,band_ladder,Band 21x-34x,high,Denver Nuggets ML,Denver Nuggets ML,-162,-143,-4.83,loss
+2026-11-29,NFL,band_ladder,Band 2x-3x,low,Washington Commanders ML,Washington Commanders ML,-294,-317,1.88,win
+2026-11-29,NBA,band_ladder,Band 2x-3x,low,New York Knicks ML,New York Knicks ML,-200,-204,0.66,loss
+2026-11-29,NFL,band_ladder,Band 34x-55x,high,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-160,-189,6.27,loss
+2026-11-29,NBA,band_ladder,Band 34x-55x,high,Detroit Pistons ML,Detroit Pistons ML,-185,-166,-3.86,loss
+2026-11-29,NBA,band_ladder,Band 34x-55x,high,Phoenix Suns ML,Phoenix Suns ML,-189,-191,0.36,loss
+2026-11-29,NBA,band_ladder,Band 34x-55x,high,New York Knicks ML,New York Knicks ML,-200,-204,0.66,loss
+2026-11-29,NFL,band_ladder,Band 34x-55x,high,Cleveland Browns ML,Cleveland Browns ML,-230,-259,3.51,loss
+2026-11-29,NBA,band_ladder,Band 34x-55x,high,San Antonio Spurs ML,San Antonio Spurs ML,-185,-173,-2.38,win
+2026-11-29,NBA,band_ladder,Band 34x-55x,high,Denver Nuggets ML,Denver Nuggets ML,-162,-143,-4.83,loss
+2026-11-29,NBA,band_ladder,Band 3x-5x,mid,Minnesota Timberwolves ML,Minnesota Timberwolves ML,-335,-396,3.67,win
+2026-11-29,NBA,band_ladder,Band 3x-5x,mid,New York Knicks ML,New York Knicks ML,-200,-204,0.66,loss
+2026-11-29,NBA,band_ladder,Band 3x-5x,mid,San Antonio Spurs ML,San Antonio Spurs ML,-185,-173,-2.38,win
+2026-11-29,NFL,band_ladder,Band 5x-8x,mid,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-160,-189,6.27,loss
+2026-11-29,NBA,band_ladder,Band 5x-8x,mid,New York Knicks ML,New York Knicks ML,-200,-204,0.66,loss
+2026-11-29,NFL,band_ladder,Band 5x-8x,mid,New York Giants ML,New York Giants ML,-230,-213,-2.36,win
+2026-11-29,NFL,band_ladder,Band 5x-8x,mid,Cleveland Browns ML,Cleveland Browns ML,-230,-259,3.51,loss
+2026-11-29,NBA,band_ladder,Band 8x-13x,mid,Los Angeles Lakers ML,Los Angeles Lakers ML,-183,-203,3.61,win
+2026-11-29,NBA,band_ladder,Band 8x-13x,mid,Phoenix Suns ML,Phoenix Suns ML,-189,-191,0.36,loss
+2026-11-29,NBA,band_ladder,Band 8x-13x,mid,New York Knicks ML,New York Knicks ML,-200,-204,0.66,loss
+2026-11-29,NFL,band_ladder,Band 8x-13x,mid,New England Patriots ML,New England Patriots ML,-174,-183,1.83,win
+2026-11-29,NFL,band_ladder,Band 8x-13x,mid,Cleveland Browns ML,Cleveland Browns ML,-230,-259,3.51,loss
+2026-11-30,NFL,safe,Safe,low,TAMPA BAY BUCCANEERS,TAMPA BAY BUCCANEERS,-178,-189,2.14,loss
+2026-11-30,NBA,core,Core,mid,Denver Nuggets @ Detroit Pistons,OVER 219.5,-105,-110,2.27,loss
+2026-11-30,NBA,high_variance,High-Variance,high,DALLAS MAVERICKS,DALLAS MAVERICKS,130,114,7.48,loss
+2026-11-30,NHL,core,Core,mid,Columbus Blue Jackets @ Pittsburgh Penguins,UNDER 6.0,-102,-125,10.02,loss
+2026-11-30,NBA,core,Core,mid,San Antonio Spurs @ Milwaukee Bucks,UNDER 223.5,-105,-110,2.27,loss
+2026-11-30,NHL,high_variance,High-Variance,high,CHICAGO BLACKHAWKS,CHICAGO BLACKHAWKS,250,240,2.94,win
+2026-11-30,NBA,band_ladder,Band 13x-21x,high,Boston Celtics ML,Boston Celtics ML,-136,-135,-0.31,win
+2026-11-30,NBA,band_ladder,Band 13x-21x,high,New Orleans Pelicans ML,New Orleans Pelicans ML,-138,-125,-4.19,win
+2026-11-30,NHL,band_ladder,Band 13x-21x,high,Toronto Maple Leafs ML,Toronto Maple Leafs ML,-134,-135,0.32,win
+2026-11-30,NHL,band_ladder,Band 13x-21x,high,Ottawa Senators ML,Ottawa Senators ML,-135,-166,8.63,win
+2026-11-30,NBA,band_ladder,Band 13x-21x,high,Houston Rockets ML,Houston Rockets ML,-225,-205,-2.91,win
+2026-11-30,NBA,band_ladder,Band 1x-2x,low,San Antonio Spurs ML,San Antonio Spurs ML,-675,-351,-10.64,loss
+2026-11-30,NFL,band_ladder,Band 21x-34x,high,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-178,-189,2.14,loss
+2026-11-30,NBA,band_ladder,Band 21x-34x,high,Boston Celtics ML,Boston Celtics ML,-136,-135,-0.31,win
+2026-11-30,NBA,band_ladder,Band 21x-34x,high,New Orleans Pelicans ML,New Orleans Pelicans ML,-138,-125,-4.19,win
+2026-11-30,NHL,band_ladder,Band 21x-34x,high,Toronto Maple Leafs ML,Toronto Maple Leafs ML,-134,-135,0.32,win
+2026-11-30,NHL,band_ladder,Band 21x-34x,high,Ottawa Senators ML,Ottawa Senators ML,-135,-166,8.63,win
+2026-11-30,NHL,band_ladder,Band 21x-34x,high,Carolina Hurricanes ML,Carolina Hurricanes ML,-205,-205,0,win
+2026-11-30,NBA,band_ladder,Band 2x-3x,low,San Antonio Spurs ML,San Antonio Spurs ML,-675,-351,-10.64,loss
+2026-11-30,NHL,band_ladder,Band 2x-3x,low,Toronto Maple Leafs ML,Toronto Maple Leafs ML,-134,-135,0.32,win
+2026-11-30,NBA,band_ladder,Band 34x-55x,high,Charlotte Hornets ML,Charlotte Hornets ML,-150,-154,1.05,win
+2026-11-30,NFL,band_ladder,Band 34x-55x,high,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-178,-189,2.14,loss
+2026-11-30,NBA,band_ladder,Band 34x-55x,high,Boston Celtics ML,Boston Celtics ML,-136,-135,-0.31,win
+2026-11-30,NBA,band_ladder,Band 34x-55x,high,New Orleans Pelicans ML,New Orleans Pelicans ML,-138,-125,-4.19,win
+2026-11-30,NHL,band_ladder,Band 34x-55x,high,Toronto Maple Leafs ML,Toronto Maple Leafs ML,-134,-135,0.32,win
+2026-11-30,NHL,band_ladder,Band 34x-55x,high,Ottawa Senators ML,Ottawa Senators ML,-135,-166,8.63,win
+2026-11-30,NBA,band_ladder,Band 34x-55x,high,Houston Rockets ML,Houston Rockets ML,-225,-205,-2.91,win
+2026-11-30,NBA,band_ladder,Band 3x-5x,mid,Boston Celtics ML,Boston Celtics ML,-136,-135,-0.31,win
+2026-11-30,NHL,band_ladder,Band 3x-5x,mid,Ottawa Senators ML,Ottawa Senators ML,-135,-166,8.63,win
+2026-11-30,NBA,band_ladder,Band 5x-8x,mid,Charlotte Hornets ML,Charlotte Hornets ML,-150,-154,1.05,win
+2026-11-30,NBA,band_ladder,Band 5x-8x,mid,Boston Celtics ML,Boston Celtics ML,-136,-135,-0.31,win
+2026-11-30,NHL,band_ladder,Band 5x-8x,mid,Ottawa Senators ML,Ottawa Senators ML,-135,-166,8.63,win
+2026-11-30,NFL,band_ladder,Band 8x-13x,mid,Tampa Bay Buccaneers ML,Tampa Bay Buccaneers ML,-178,-189,2.14,loss
+2026-11-30,NBA,band_ladder,Band 8x-13x,mid,Boston Celtics ML,Boston Celtics ML,-136,-135,-0.31,win
+2026-11-30,NBA,band_ladder,Band 8x-13x,mid,New Orleans Pelicans ML,New Orleans Pelicans ML,-138,-125,-4.19,win
+2026-11-30,NHL,band_ladder,Band 8x-13x,mid,Ottawa Senators ML,Ottawa Senators ML,-135,-166,8.63,win
+2026-12-01,NHL,core,Core,mid,Dallas Stars @ Seattle Kraken,OVER 6.0,-110,-130,7.91,push
+2026-12-01,NBA,band_ladder,Band 13x-21x,high,Portland Trail Blazers ML,Portland Trail Blazers ML,-138,-179,10.65,loss
+2026-12-01,NBA,band_ladder,Band 13x-21x,high,Golden State Warriors ML,Golden State Warriors ML,-168,-191,4.7,loss
+2026-12-01,NBA,band_ladder,Band 13x-21x,high,Cleveland Cavaliers ML,Cleveland Cavaliers ML,-145,-122,-7.15,loss
+2026-12-01,NHL,band_ladder,Band 13x-21x,high,Dallas Stars ML,Dallas Stars ML,-167,-205,7.46,win
+2026-12-01,NHL,band_ladder,Band 1x-2x,low,Washington Capitals ML,Washington Capitals ML,-320,-360,2.72,win
+2026-12-01,NHL,band_ladder,Band 21x-34x,high,Detroit Red Wings ML,Detroit Red Wings ML,-150,-148,-0.54,loss
+2026-12-01,NBA,band_ladder,Band 21x-34x,high,Portland Trail Blazers ML,Portland Trail Blazers ML,-138,-179,10.65,loss
+2026-12-01,NBA,band_ladder,Band 21x-34x,high,Golden State Warriors ML,Golden State Warriors ML,-168,-191,4.7,loss
+2026-12-01,NBA,band_ladder,Band 21x-34x,high,Cleveland Cavaliers ML,Cleveland Cavaliers ML,-145,-122,-7.15,loss
+2026-12-01,NHL,band_ladder,Band 21x-34x,high,Edmonton Oilers ML,Edmonton Oilers ML,-142,-135,-2.1,win
+2026-12-01,NHL,band_ladder,Band 21x-34x,high,Dallas Stars ML,Dallas Stars ML,-167,-205,7.46,win
+2026-12-01,NBA,band_ladder,Band 2x-3x,low,Houston Rockets ML,Houston Rockets ML,-209,-217,1.21,win
+2026-12-01,NHL,band_ladder,Band 2x-3x,low,New Jersey Devils ML,New Jersey Devils ML,-265,-258,-0.74,win
+2026-12-01,NBA,band_ladder,Band 34x-55x,high,Houston Rockets ML,Houston Rockets ML,-209,-217,1.21,win
+2026-12-01,NBA,band_ladder,Band 34x-55x,high,Portland Trail Blazers ML,Portland Trail Blazers ML,-138,-179,10.65,loss
+2026-12-01,NBA,band_ladder,Band 34x-55x,high,Golden State Warriors ML,Golden State Warriors ML,-168,-191,4.7,loss
+2026-12-01,NBA,band_ladder,Band 34x-55x,high,Cleveland Cavaliers ML,Cleveland Cavaliers ML,-145,-122,-7.15,loss
+2026-12-01,NHL,band_ladder,Band 34x-55x,high,Edmonton Oilers ML,Edmonton Oilers ML,-142,-135,-2.1,win
+2026-12-01,NHL,band_ladder,Band 34x-55x,high,Minnesota Wild ML,Minnesota Wild ML,-155,-142,-3.47,win
+2026-12-01,NHL,band_ladder,Band 3x-5x,mid,Edmonton Oilers ML,Edmonton Oilers ML,-142,-135,-2.1,win
+2026-12-01,NBA,band_ladder,Band 5x-8x,mid,Portland Trail Blazers ML,Portland Trail Blazers ML,-138,-179,10.65,loss
+2026-12-01,NHL,band_ladder,Band 5x-8x,mid,Minnesota Wild ML,Minnesota Wild ML,-155,-142,-3.47,win
+2026-12-01,NBA,band_ladder,Band 8x-13x,mid,Portland Trail Blazers ML,Portland Trail Blazers ML,-138,-179,10.65,loss
+2026-12-01,NBA,band_ladder,Band 8x-13x,mid,Golden State Warriors ML,Golden State Warriors ML,-168,-191,4.7,loss
+2026-12-01,NHL,band_ladder,Band 8x-13x,mid,Minnesota Wild ML,Minnesota Wild ML,-155,-142,-3.47,win
+2026-12-02,NHL,core,Core,mid,BUFFALO SABRES,BUFFALO SABRES,123,114,4.21,loss
+2026-12-22,NHL,high_variance,High-Variance,high,ST LOUIS BLUES,ST LOUIS BLUES,220,195,8.47,win
+2026-12-22,NCAAB,core,Core,mid,MEMPHIS TIGERS,MEMPHIS TIGERS,-1600,,,win
+2026-12-22,NCAAB,safe,Safe,low,XAVIER MUSKETEERS,XAVIER MUSKETEERS,-160,,,win
+2026-12-22,NCAAB,safe,Safe,low,SAN JOSÉ ST SPARTANS,SAN JOSÉ ST SPARTANS,-375,,,win
+2026-12-22,NHL,core,Core,mid,Winnipeg Jets @ Nashville Predators,UNDER 5.5,114,-122,17.6,win
+2026-12-22,NHL,safe,Safe,low,NASHVILLE PREDATORS,NASHVILLE PREDATORS,-150,-166,4.01,loss
+2026-12-22,NCAAB,safe,Safe,low,CSU NORTHRIDGE MATAD,CSU NORTHRIDGE MATAD,-245,,,win
+2026-12-22,NCAAB,core,Core,mid,PORTLAND PILOTS,PORTLAND PILOTS,110,,,win
+2026-12-22,NHL,core,Core,mid,Toronto Maple Leafs @ Detroit Red Wings,UNDER 5.5,107,102,2.48,loss
+2026-12-22,NHL,core,Core,mid,Boston Bruins @ New York Islanders,OVER 6.5,110,105,2.44,win
+2026-12-22,NCAAB,high_variance,High-Variance,high,NORFOLK ST SPARTANS,NORFOLK ST SPARTANS,320,,,loss
+2026-12-22,NCAAB,high_variance,High-Variance,high,CSU BAKERSFIELD ROAD,CSU BAKERSFIELD ROAD,380,,,loss
+2026-12-22,NHL,band_ladder,Band 13x-21x,high,New Jersey Devils ML,New Jersey Devils ML,-155,-155,0,loss
+2026-12-22,NBA,band_ladder,Band 13x-21x,high,Golden State Warriors ML,Golden State Warriors ML,-149,129,-27.02,loss
+2026-12-22,NHL,band_ladder,Band 13x-21x,high,Nashville Predators ML,Nashville Predators ML,-150,-166,4.01,loss
+2026-12-22,NHL,band_ladder,Band 13x-21x,high,Montréal Canadiens ML,Montréal Canadiens ML,-160,,,loss
+2026-12-22,NCAAF,band_ladder,Band 13x-21x,high,Delaware Blue Hens ML,Delaware Blue Hens ML,-134,-198,16.03,loss
+2026-12-22,NCAAF,band_ladder,Band 1x-2x,low,Georgia Southern Eagles ML,Georgia Southern Eagles ML,-385,-500,4.98,win
+2026-12-22,NHL,band_ladder,Band 21x-34x,high,New Jersey Devils ML,New Jersey Devils ML,-155,-155,0,loss
+2026-12-22,NCAAF,band_ladder,Band 21x-34x,high,Liberty Flames ML,Liberty Flames ML,-170,-125,-11.76,loss
+2026-12-22,NBA,band_ladder,Band 21x-34x,high,Golden State Warriors ML,Golden State Warriors ML,-149,129,-27.02,loss
+2026-12-22,NHL,band_ladder,Band 21x-34x,high,Nashville Predators ML,Nashville Predators ML,-150,-166,4.01,loss
+2026-12-22,NCAAF,band_ladder,Band 21x-34x,high,Delaware Blue Hens ML,Delaware Blue Hens ML,-134,-198,16.03,loss
+2026-12-22,NCAAF,band_ladder,Band 21x-34x,high,Louisiana Ragin Cajuns ML,Louisiana Ragin Cajuns ML,-150,-238,17.36,win
+2026-12-22,NCAAF,band_ladder,Band 2x-3x,low,Liberty Flames ML,Liberty Flames ML,-170,-125,-11.76,loss
+2026-12-22,NCAAF,band_ladder,Band 2x-3x,low,Georgia Southern Eagles ML,Georgia Southern Eagles ML,-385,-500,4.98,win
+2026-12-22,NHL,band_ladder,Band 34x-55x,high,New Jersey Devils ML,New Jersey Devils ML,-155,-155,0,loss
+2026-12-22,NCAAF,band_ladder,Band 34x-55x,high,Liberty Flames ML,Liberty Flames ML,-170,-125,-11.76,loss
+2026-12-22,NBA,band_ladder,Band 34x-55x,high,Golden State Warriors ML,Golden State Warriors ML,-149,129,-27.02,loss
+2026-12-22,NHL,band_ladder,Band 34x-55x,high,Nashville Predators ML,Nashville Predators ML,-150,-166,4.01,loss
+2026-12-22,NHL,band_ladder,Band 34x-55x,high,Montréal Canadiens ML,Montréal Canadiens ML,-160,,,loss
+2026-12-22,NCAAF,band_ladder,Band 34x-55x,high,Delaware Blue Hens ML,Delaware Blue Hens ML,-134,-198,16.03,loss
+2026-12-22,NCAAF,band_ladder,Band 34x-55x,high,Louisiana Ragin Cajuns ML,Louisiana Ragin Cajuns ML,-150,-238,17.36,win
+2026-12-22,NCAAF,band_ladder,Band 3x-5x,mid,UNLV Rebels ML,UNLV Rebels ML,-135,-278,28.02,win
+2026-12-22,NCAAF,band_ladder,Band 3x-5x,mid,Delaware Blue Hens ML,Delaware Blue Hens ML,-134,-198,16.03,loss
+2026-12-22,NHL,band_ladder,Band 5x-8x,mid,New Jersey Devils ML,New Jersey Devils ML,-155,-155,0,loss
+2026-12-22,NCAAF,band_ladder,Band 5x-8x,mid,UNLV Rebels ML,UNLV Rebels ML,-135,-278,28.02,win
+2026-12-22,NCAAF,band_ladder,Band 5x-8x,mid,Delaware Blue Hens ML,Delaware Blue Hens ML,-134,-198,16.03,loss
+2026-12-22,NHL,band_ladder,Band 8x-13x,mid,New Jersey Devils ML,New Jersey Devils ML,-155,-155,0,loss
+2026-12-22,NBA,band_ladder,Band 8x-13x,mid,Golden State Warriors ML,Golden State Warriors ML,-149,129,-27.02,loss
+2026-12-22,NHL,band_ladder,Band 8x-13x,mid,Nashville Predators ML,Nashville Predators ML,-150,-166,4.01,loss
+2026-12-22,NCAAF,band_ladder,Band 8x-13x,mid,Delaware Blue Hens ML,Delaware Blue Hens ML,-134,-198,16.03,loss
+2026-12-23,NCAAB,safe,Safe,low,ST. JOHN'S RED STORM,ST. JOHN'S RED STORM,-320,-349,2.02,win
+2026-12-23,NBA,safe,Safe,low,CLEVELAND CAVALIERS,CLEVELAND CAVALIERS,-280,-407,8.95,win
+2026-12-23,NCAAB,high_variance,High-Variance,high,BUTLER BULLDOGS,BUTLER BULLDOGS,290,,,loss
+2026-12-23,NBA,core,Core,mid,Golden State Warriors @ Los Angeles Clippers,OVER 227.5,-107,,,loss
+2026-12-23,NBA,core,Core,mid,DETROIT PISTONS,DETROIT PISTONS,120,116,1.85,loss
+2026-12-23,NCAAF,band_ladder,Band 13x-21x,high,UNLV Rebels ML,UNLV Rebels ML,-136,-278,27.62,win
+2026-12-23,NBA,band_ladder,Band 13x-21x,high,Phoenix Suns ML,Phoenix Suns ML,-135,-134,-0.32,loss
+2026-12-23,NBA,band_ladder,Band 1x-2x,low,San Antonio Spurs ML,San Antonio Spurs ML,-493,-492,-0.03,win
+2026-12-23,NBA,band_ladder,Band 21x-34x,high,Orlando Magic ML,Orlando Magic ML,-145,-166,5.44,loss
+2026-12-23,NCAAF,band_ladder,Band 21x-34x,high,Liberty Flames ML,Liberty Flames ML,-165,-125,-10.77,loss
+2026-12-23,NCAAF,band_ladder,Band 21x-34x,high,UNLV Rebels ML,UNLV Rebels ML,-136,-278,27.62,win
+2026-12-23,NBA,band_ladder,Band 21x-34x,high,Phoenix Suns ML,Phoenix Suns ML,-135,-134,-0.32,loss
+2026-12-23,NCAAF,band_ladder,Band 21x-34x,high,Louisiana Ragin Cajuns ML,Louisiana Ragin Cajuns ML,-165,-238,13.09,win
+2026-12-23,NBA,band_ladder,Band 2x-3x,low,Cleveland Cavaliers ML,Cleveland Cavaliers ML,-280,-407,8.95,win
+2026-12-23,NBA,band_ladder,Band 2x-3x,low,Houston Rockets ML,Houston Rockets ML,-209,-249,5.48,win
+2026-12-23,NBA,band_ladder,Band 34x-55x,high,Orlando Magic ML,Orlando Magic ML,-145,-166,5.44,loss
+2026-12-23,NCAAF,band_ladder,Band 34x-55x,high,Liberty Flames ML,Liberty Flames ML,-165,-125,-10.77,loss
+2026-12-23,NCAAF,band_ladder,Band 34x-55x,high,UNLV Rebels ML,UNLV Rebels ML,-136,-278,27.62,win
+2026-12-23,NBA,band_ladder,Band 34x-55x,high,Phoenix Suns ML,Phoenix Suns ML,-135,-134,-0.32,loss
+2026-12-23,NCAAF,band_ladder,Band 3x-5x,mid,UNLV Rebels ML,UNLV Rebels ML,-136,-278,27.62,win
+2026-12-23,NBA,band_ladder,Band 3x-5x,mid,Phoenix Suns ML,Phoenix Suns ML,-135,-134,-0.32,loss
+2026-12-23,NBA,band_ladder,Band 5x-8x,mid,Orlando Magic ML,Orlando Magic ML,-145,-166,5.44,loss
+2026-12-23,NCAAF,band_ladder,Band 5x-8x,mid,UNLV Rebels ML,UNLV Rebels ML,-136,-278,27.62,win
+2026-12-23,NBA,band_ladder,Band 5x-8x,mid,Phoenix Suns ML,Phoenix Suns ML,-135,-134,-0.32,loss
+2026-12-23,NCAAF,band_ladder,Band 8x-13x,mid,UNLV Rebels ML,UNLV Rebels ML,-136,-278,27.62,win
+2026-12-23,NBA,band_ladder,Band 8x-13x,mid,Phoenix Suns ML,Phoenix Suns ML,-135,-134,-0.32,loss
+2026-12-24,NCAAF,core,Core,mid,San Diego State Aztecs @ UNLV Rebels,UNDER 50.5,-102,-108,2.83,loss
+2026-12-24,NCAAF,core,Core,mid,WYOMING COWBOYS,WYOMING COWBOYS,-103,-122,8.31,win
+2026-12-24,NCAAF,band_ladder,Band 21x-34x,high,UNLV Rebels ML,UNLV Rebels ML,-152,-278,21.93,win
+2026-12-24,NCAAF,band_ladder,Band 34x-55x,high,UNLV Rebels ML,UNLV Rebels ML,-152,-278,21.93,win
+2026-12-24,NCAAF,band_ladder,Band 8x-13x,mid,UNLV Rebels ML,UNLV Rebels ML,-152,-278,21.93,win

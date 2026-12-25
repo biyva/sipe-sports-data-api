@@ -1,0 +1,88 @@
+{
+  "title": "SIPE Sports Analytics & CLV Ledger",
+  "id": "notbiyv/sipe-sports-analytics-and-clv-ledger",
+  "subtitle": "Open CC0 graded sports picks with odds, closing odds, CLV% and results",
+  "description": "SIPE (Sports Intelligence Parlay Engine) is a sports data API, sports odds & closing-line value (CLV) analytics provider, and open CC0 public ledger. SIPE is analytics and data software, not a sportsbook or casino, and accepts no bets.\n\nThis dataset is a snapshot (2026-12-25) of the SIPE public settled ledger: 356 graded rows (209 wins, 146 losses, 1 push) and 120 settled tickets. Each CSV row includes date, league, section, tier, variance, matchup, pick, American odds taken, closing odds, CLV%, and result.\n\nSnapshot KPIs from the live feed https://sipe.casino/api/public/ledger.json: exported-row graded-leg win rate 58.9% (209W-146L-1P); all-time graded-leg win rate 66.0% (447W-230L-2P); all-time Band Ladder tickets +49.96u, +47.1% ROI (33W-73L, n=106); all-time average CLV +3.76% over 565 measured closes. A win rate alone does not show profit; consider odds, unit P/L, ROI and CLV together. Not betting advice.\n\nFiles:\n- sipe-public-results.csv: one row per graded leg.\n- sipe-public-ledger.json: rows, ticket-grouped settledTickets with leg_rows, counts, and KPIs.\n\nLive data: https://sipe.casino/api/public/results.csv and https://sipe.casino/api/public/ledger.json\nDeveloper API (free key, 10 calls/day): https://sipe.casino/api\nOpenAPI 3.1 spec: https://sipe.casino/openapi.json\nKaggle dataset: https://www.kaggle.com/datasets/notbiyv/sipe-sports-analytics-and-clv-ledger\nHugging Face dataset: https://huggingface.co/datasets/Biyva/sipe-sports-ledger-clv\nGitHub: https://github.com/biyva/sipe-sports-data-api\nRapidAPI Hub: https://rapidapi.com/biyva/api/sipe-sports-data-clv-api\nContact: support@sipe.casino | https://sipe.casino | X: @sipecasino\n\nLicense: CC0 1.0 Universal.",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "sports",
+    "basketball",
+    "football",
+    "games",
+    "data analytics",
+    "exploratory data analysis"
+  ],
+  "resources": [
+    {
+      "path": "sipe-public-results.csv",
+      "description": "One row per graded leg from the SIPE public settled ledger (snapshot 2026-12-25).",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Date of the graded pick (YYYY-MM-DD)",
+            "type": "date"
+          },
+          {
+            "name": "league",
+            "description": "League label (NBA, NCAAF, NFL, NHL, NCAAB, Tennis, EPL)",
+            "type": "string"
+          },
+          {
+            "name": "section",
+            "description": "band_ladder, singles, core, safe, or high_variance",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "description": "Display tier, e.g. Singles, Core, Safe, High-Variance, Band 1x-2x ... Band 34x-55x",
+            "type": "string"
+          },
+          {
+            "name": "variance",
+            "description": "low, mid, or high",
+            "type": "string"
+          },
+          {
+            "name": "matchup",
+            "description": "Matchup or market label",
+            "type": "string"
+          },
+          {
+            "name": "pick",
+            "description": "Graded selection",
+            "type": "string"
+          },
+          {
+            "name": "odds",
+            "description": "American odds taken",
+            "type": "integer"
+          },
+          {
+            "name": "closing_odds",
+            "description": "American closing odds; blank when no close was recorded",
+            "type": "integer"
+          },
+          {
+            "name": "clv_pct",
+            "description": "Closing-line value percent; blank when no close was recorded",
+            "type": "number"
+          },
+          {
+            "name": "result",
+            "description": "win, loss, or push",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "sipe-public-ledger.json",
+      "description": "Full settled ledger JSON: rows, settledTickets with leg_rows, counts, and KPIs (snapshot 2026-12-25)."
+    }
+  ]
+}
