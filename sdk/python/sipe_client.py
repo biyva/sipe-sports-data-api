@@ -7,8 +7,10 @@ Public CC0 feeds need no key:
     GET /api/public/ledger.json
     GET /api/public/results.csv
     GET /api/public/ledger.csv
+    GET /api/public/slate-hash.json
 
-Authenticated endpoints need a free key (10 calls/day) sent as X-SIPE-API-Key:
+Authenticated endpoints need a free key (10 calls/day) or the paid API / CLV
+Data Feed (10,000 calls/month, 334 calls/day cap), sent as X-SIPE-API-Key:
     GET /api/v1/ledger, /api/v1/results, /api/v1/picks, /api/v1/clv
 
 Only the Python standard library is used (urllib.request).

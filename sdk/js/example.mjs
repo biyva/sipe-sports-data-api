@@ -20,6 +20,9 @@ async function main() {
   console.log("SIPE public ledger snapshot:", ledger.snapshotDate, "| license:", ledger.license);
   console.log("CSV graded rows:", rows.length, "| JSON settled rows:", ledger.rows.length, "| settled tickets:", ledger.settledTickets.length);
   console.log("Exported rows:", JSON.stringify(ledger.counts));
+  if (ledger.uniquePicks) {
+    console.log("Unique picks:", ledger.uniquePicks.count, "| leg placements:", ledger.uniquePicks.legPlacementsCount, "| unique-pick win rate:", ledger.uniquePicks.winRate);
+  }
   console.log("Exported-row graded-leg win rate:", k.graded_leg.win_rate, rec(k.graded_leg));
   console.log("All-time graded-leg win rate:", at.graded_leg.win_rate, rec(at.graded_leg));
   console.log("All-time Band Ladder tickets:", signed(bl.pl) + "u", bl.roi, "ROI", "(" + bl.w + "W-" + bl.l + "L, n=" + bl.n + ")");

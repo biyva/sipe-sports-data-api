@@ -28,6 +28,9 @@ def main() -> int:
     print("SIPE public ledger snapshot:", ledger["snapshotDate"], "| license:", ledger["license"])
     print("CSV graded rows:", len(rows), "| JSON settled rows:", len(ledger["rows"]), "| settled tickets:", len(ledger["settledTickets"]))
     print("Exported rows:", ledger["counts"])
+    up = ledger.get("uniquePicks") or {}
+    if up:
+        print("Unique picks:", up.get("count"), "| leg placements:", up.get("legPlacementsCount"), "| unique-pick win rate:", up.get("winRate"))
     print("Exported-row graded-leg win rate:", k["graded_leg"]["win_rate"], rec(k["graded_leg"]))
     print("All-time graded-leg win rate:", at["graded_leg"]["win_rate"], rec(at["graded_leg"]))
     print("All-time Band Ladder tickets:", "{0:+}u".format(bl["pl"]), bl["roi"], "ROI", "({0}W-{1}L, n={2})".format(bl["w"], bl["l"], bl["n"]))

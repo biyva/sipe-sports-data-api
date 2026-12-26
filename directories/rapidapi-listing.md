@@ -1,6 +1,6 @@
 # RapidAPI listing kit — SIPE Sports Data & CLV API
 
-Prepared 2026-12-25 from the live spec at https://sipe.casino/openapi.json. Nothing has been submitted.
+Prepared 2026-12-26 from the live spec at https://sipe.casino/openapi.json. Live listing: https://rapidapi.com/biyva/api/sipe-sports-data-clv-api
 
 ## Provider setup (RapidAPI Studio → Add API)
 
@@ -21,8 +21,9 @@ Prepared 2026-12-25 from the live spec at https://sipe.casino/openapi.json. Noth
 SIPE (Sports Intelligence Parlay Engine) is a sports data API and closing-line value (CLV) analytics provider with an open, CC0-licensed public ledger of graded results. SIPE is analytics and data software — not a sportsbook or casino — and accepts no bets.
 
 **Open CC0 feeds (no key required)**
-- `GET /api/public/ledger.json` — settled rows, ticket-grouped settled tickets with ordered legs, all-time and 30-day KPIs, and per-bucket scorecards.
+- `GET /api/public/ledger.json` — settled rows, ticket-grouped settled tickets with ordered legs, all-time and 30-day KPIs, per-bucket scorecards, and unique picks beside total leg placements.
 - `GET /api/public/results.csv` — filterable RFC 4180 CSV of graded results (`section`, `variance`, `band`, `outcome`, `q`).
+- `GET /api/public/slate-hash.json` — pre-game SHA-256 slate digest. Daily proofs are archived at https://github.com/biyva/sipe-sports-data-api/tree/main/proofs/pregame-hashes.
 
 **Authenticated endpoints (API key)**
 - `GET /api/v1/ledger` — settled ledger, KPIs, scorecards, and settled tickets.
@@ -30,9 +31,9 @@ SIPE (Sports Intelligence Parlay Engine) is a sports data API and closing-line v
 - `GET /api/v1/picks` — public slate summary and open low-variance Band Ladder metadata.
 - `GET /api/v1/clv` — CLV% analytics by league and section, including beat-close rates.
 
-**Snapshot (live ledger, 2026-12-25):** 356 graded rows in the public export; all-time graded-leg win rate 66.0% (447W-230L-2P); all-time Band Ladder tickets +49.96u, +47.1% ROI across 106 settled tickets; all-time average CLV +3.76% over 565 measured closes. A win rate alone does not show profit; consider odds, unit P/L, ROI, and CLV together. Not betting advice.
+**Snapshot (live ledger fetched 2026-12-26):** 733 total leg placements (483W-248L-2P, 66.1% graded-leg win rate, +14.59u); 369 unique picks; Band Ladder tickets +39.96u, +34.4% ROI across 116 settled tickets; average CLV +3.52% over 619 measured closes. Live endpoints update automatically as games settle. A win rate alone does not show profit; consider odds, unit P/L, ROI, and CLV together. Not betting advice.
 
-Coverage in the current export: NBA, NCAAF, NFL, NHL, NCAAB, Tennis, EPL.
+Coverage in the current export: NBA, NCAAF, NFL, NHL, Tennis, MLB, NCAAB, WNBA, EPL, USA MLS.
 
 Docs: https://sipe.casino/api · OpenAPI: https://sipe.casino/openapi.json · llms.txt: https://sipe.casino/llms.txt
 Contact: support@sipe.casino · https://sipe.casino · X: @sipecasino
@@ -41,8 +42,8 @@ Contact: support@sipe.casino · https://sipe.casino · X: @sipecasino
 
 | Plan | Price | Quota | Notes |
 | --- | --- | --- | --- |
-| Free / Basic | $0 | 10 requests/day | Matches SIPE's free developer key (resets 00:00 UTC). |
-| High-volume API / CLV Data Feed | $499/mo | Set in RapidAPI Studio to match the SIPE paid key | SIPE paid tier listed at $499/mo in https://sipe.casino/llms.txt. |
+| Free / Basic | $0 | 10 requests/day | Matches SIPE's free developer key. |
+| High-volume API / CLV Data Feed | $499/mo | 10,000 requests/month, capped at 334 requests/day | Matches the SIPE paid API / CLV Data Feed quota. |
 
 ## Key handling (decide before publishing)
 
@@ -57,6 +58,7 @@ RapidAPI calls the base URL directly and adds its own `X-RapidAPI-Key` / `X-Rapi
 | --- | --- | --- |
 | GET | /api/public/ledger.json | None |
 | GET | /api/public/results.csv | None |
+| GET | /api/public/slate-hash.json | None |
 | GET | /api/v1/ledger | X-SIPE-API-Key |
 | GET | /api/v1/results | X-SIPE-API-Key |
 | GET | /api/v1/picks | X-SIPE-API-Key |

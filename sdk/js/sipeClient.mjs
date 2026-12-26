@@ -5,8 +5,10 @@
  * SIPE (https://sipe.casino) is sports data, CLV analytics, and open CC0 public
  * ledger software. It is not a sportsbook or casino and accepts no bets.
  *
- * Public CC0 feeds need no key: /api/public/ledger.json, /api/public/results.csv, /api/public/ledger.csv
- * Authenticated endpoints need a free key (10 calls/day) sent as X-SIPE-API-Key:
+ * Public CC0 feeds need no key: /api/public/ledger.json, /api/public/results.csv,
+ * /api/public/ledger.csv, /api/public/slate-hash.json
+ * Authenticated endpoints need a free key (10 calls/day) or the paid API / CLV
+ * Data Feed (10,000 calls/month, 334 calls/day cap), sent as X-SIPE-API-Key:
  *   /api/v1/ledger, /api/v1/results, /api/v1/picks, /api/v1/clv
  */
 
