@@ -1,0 +1,77 @@
+name: Stamp pre-game hash
+
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch, verify, and stamp daily hash
+        env:
+          SLATE_HASH_URL: https://sipe.casino/api/public/slate-hash.json
+        run: |
+          set -euo pipefail
+
+          payload="$(curl -fsSL "$SLATE_HASH_URL")"
+
+          date="$(jq -r '.date // empty' <<<"$payload")"
+          item_count="$(jq -r '.itemCount // empty' <<<"$payload")"
+          sha256="$(jq -r '.sha256 // empty' <<<"$payload")"
+          generated_at="$(jq -r '.generatedAt // empty' <<<"$payload")"
+
+          if ! [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "Invalid or missing date: ${date:-<empty>}" >&2
+            exit 1
+          fi
+
+          if ! [[ "$item_count" =~ ^[0-9]+$ ]] || [ "$item_count" -le 0 ]; then
+            echo "itemCount must be > 0, got: ${item_count:-<empty>}" >&2
+            exit 1
+          fi
+
+          if ! [[ "$sha256" =~ ^[0-9a-fA-F]{64}$ ]]; then
+            echo "sha256 must be a 64-character hex digest, got: ${sha256:-<empty>}" >&2
+            exit 1
+          fi
+
+          sha256="$(printf '%s' "$sha256" | tr '[:upper:]' '[:lower:]')"
+
+          out="proofs/pregame-hashes/${date}.json"
+          mkdir -p proofs/pregame-hashes
+
+          if [ -f "$out" ]; then
+            existing_hash="$(jq -r '.sha256 // empty' "$out")"
+            if [ "$existing_hash" = "$sha256" ]; then
+              echo "Hash unchanged for ${date}; skipping commit."
+              exit 0
+            fi
+            echo "Hash changed for ${date}: ${existing_hash} -> ${sha256}"
+          else
+            echo "No existing proof for ${date}; writing new file."
+          fi
+
+          jq -n \
+            --arg date "$date" \
+            --argjson itemCount "$item_count" \
+            --arg sha256 "$sha256" \
+            --arg generatedAt "$generated_at" \
+            --arg source "$SLATE_HASH_URL" \
+            '{date: $date, itemCount: $itemCount, sha256: $sha256, generatedAt: $generatedAt, source: $source}' \
+            > "$out"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$out"
+          git commit -m "Stamp pre-game slate hash for ${date}"
+          git push origin HEAD:main
