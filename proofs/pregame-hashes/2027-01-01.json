@@ -1,12 +1,7 @@
 {
   "date": "2027-01-01",
-  "itemCount": 20,
-  "sha256": "12fc4407ba2e90284169fe8949332788bd3bdd88ad17c0ddd4952687cccfd8a0",
-  "generatedAt": "2027-01-01T15:23:38.905Z",
-  "canonicalFormat": "UTF-8 text, one line per distinct pre-game pick: date|sport|matchup|pick|taken_odds|logged_at. date = UTC date the pick was logged (YYYY-MM-DD). sport = sport_key. matchup = 'Away @ Home'. pick = selection (totals carry the line, e.g. 'UNDER 47.0'). taken_odds = American odds as an integer. logged_at = created_at_utc normalized to YYYY-MM-DDTHH:MM:SSZ. Text fields are trimmed, internal whitespace collapsed, uppercased. Lines are sorted ascending by Unicode code point and joined with '\\n' (no trailing newline). sha256 is the lowercase hex SHA-256 of that text. A pick is included only when logged_at is earlier than its commence time. Identical lines (the same pick placed in several tiers) count once.",
-  "algorithm": "SHA-256",
-  "license": "CC0 — public domain, no attribution required",
-  "scope": "Picks logged on this UTC date whose logged_at is earlier than game commence. The response publishes only the digest and count, never the picks.",
-  "githubProofsUrl": "https://github.com/biyva/sipe-sports-data-api/tree/main/proofs/pregame-hashes",
-  "verification": "Recompute SHA-256 over the canonical lines for this date and compare with sha256. Daily pre-game SHA-256 digests are published to the public GitHub archive (https://github.com/biyva/sipe-sports-data-api/tree/main/proofs/pregame-hashes) for independent verification against backdating. Compare sha256 here with the archived file for the same date."
+  "itemCount": 48,
+  "sha256": "292c01cb0b90f134786a8c508fd90c555999500106a472d48e97313efbf3dcb0",
+  "generatedAt": "",
+  "source": "https://sipe.casino/api/public/slate-hash.json"
 }
